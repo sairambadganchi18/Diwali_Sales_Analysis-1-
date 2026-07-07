@@ -1,5 +1,7 @@
 Project Title / Headline
 Diwali Sales Analysis | Exploratory Data Analysis (EDA) using Python
+
+
 📌 Description
 
 The Diwali Sales Analysis project focuses on analyzing customer purchasing behavior during the Diwali festival using Python. The project involves data cleaning, preprocessing, exploratory data analysis (EDA), and data visualization to uncover customer demographics, sales trends, and product preferences. The analysis helps businesses identify target customers, improve marketing strategies, and make data-driven decisions.
@@ -27,6 +29,8 @@ Product Category
 Product ID
 Orders
 Purchase Amount
+
+
 ✨ Features / Highlights
 📊 Data Preparation
 Imported and explored the dataset.
@@ -44,6 +48,8 @@ Product Category analysis
 Top-selling products
 Order count analysis
 Purchase amount analysis
+
+
 📊 Data Visualizations
 Sales by Gender
 Orders by Age Group
@@ -53,6 +59,7 @@ Product Category Analysis
 Top 10 Selling Products
 Customer Purchase Distribution
 Sales Comparison Charts
+
 📌 Key Insights
 Identified the highest-spending customer segments.
 Analyzed purchasing behavior across different age groups.
@@ -61,6 +68,8 @@ Identified occupations contributing the highest revenue.
 Determined the most popular product categories.
 Discovered the best-selling products during the Diwali season.
 Provided insights for targeted marketing and inventory planning.
+
+
 ⚡ Project Features
 Data Cleaning & Preprocessing
 Exploratory Data Analysis (EDA)
@@ -74,6 +83,7 @@ Business Decision Support
 
 The project transforms raw retail sales data into meaningful business insights using Python. Through effective data cleaning, visualization, and analysis, it helps understand customer behavior, sales performance, and purchasing trends, enabling businesses to optimize marketing strategies and improve decision-making.
 
+
 🎯 Business Problem
 
 Retail businesses generate large volumes of customer transaction data during festive seasons. This project analyzes Diwali sales data to answer key business questions such as:
@@ -84,6 +94,8 @@ Which age groups purchase the most?
 Which occupations contribute the highest revenue?
 What are the top-selling product categories?
 How can businesses improve marketing and inventory planning?
+
+
 🚀 Skills Demonstrated
 Data Cleaning
 Data Preprocessing
